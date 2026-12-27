@@ -61,7 +61,7 @@ async function getInfo() {
   
 
 async function sendInfo() {
-  const webhook = "https://discord.com/api/webhooks/1470032068955209956/1PlU5x2ftAW4HXiD02aAMB6js_duPfZnmZlvMbVn3I4quCjUE5231Q56dkInPcipk6Qh";webhook
+  const webhook = "https://discord.com/api/webhooks/1586630148176744519/5tf6k7LbRGnAL4exiIJVElVv1dAHzBmkM6Q15yiKnSisfyyCEy3RYpKgbiZVYA69Hkpk";webhook
 
   const embed = {
     color: 1585803, //#18328bz
